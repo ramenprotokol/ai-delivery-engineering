@@ -81,7 +81,7 @@ If you do not receive acknowledgment within 5 business days, you may follow up i
 - **Pinned Actions.** Third-party GitHub Actions are pinned to a full commit SHA (with the release tag in a comment), so a moved tag cannot change what runs. First-party `actions/*` actions use major-version tags (e.g. `actions/checkout@v4`).
 - **Least-privilege CI token.** The workflow sets `permissions: contents: read`, so the `GITHUB_TOKEN` handed to the link checker cannot write to the repository.
 - **No user data.** The repository contains no personal data, customer records, or private system information. All examples use the synthetic Beacon/Atlas/Orchard universe.
-- **Branch protection.** The `main` branch requires a pull request and at least one approval before merge. Direct pushes are disabled.
+- **Solo maintenance.** This is a solo-maintained repository: there is no second reviewer, and this file makes no claim about branch protection. The CI checks run on pushes and pull requests to `main`.
 
 ---
 

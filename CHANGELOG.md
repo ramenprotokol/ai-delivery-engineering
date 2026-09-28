@@ -9,6 +9,10 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- CI: `GITHUB_TOKEN` limited to `permissions: contents: read`, and the third-party actions (`DavidAnson/markdownlint-cli2-action`, `lycheeverse/lychee-action`) pinned to full commit SHAs. The link checker receives the token, so a re-pointed tag could otherwise have run with it.
+
 ---
 
 ## [0.1.0] - 2026-06-21

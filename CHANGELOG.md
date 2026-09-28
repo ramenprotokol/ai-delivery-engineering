@@ -12,6 +12,7 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 ### Security
 
 - CI: `GITHUB_TOKEN` limited to `permissions: contents: read`, and the third-party actions (`DavidAnson/markdownlint-cli2-action`, `lycheeverse/lychee-action`) pinned to full commit SHAs. The link checker receives the token, so a re-pointed tag could otherwise have run with it.
+- `SECURITY.md` no longer says `main` has branch protection. That is a GitHub setting the repository can't show, and `main` has been committed to directly. It now says the repository is solo-maintained and that CI runs on pushes and pull requests to `main`.
 
 ---
 
